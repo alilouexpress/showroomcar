@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-19T17:55:50.000Z",
+  "title": "Design System: SAKOU PRESTIGE",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Pure Keynote White",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "#1a1a1c",
+          "#3a3a3e",
+          "#5a5a60",
+          "#7b7b82",
+          "#9c9ca4",
+          "#bdbdc6",
+          "#dedee8",
+          "#f5f5f7"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Imperial Gold",
+        "canonical": "#d4af37",
+        "tonalRamp": [
+          "#2b2207",
+          "#52410e",
+          "#7e6417",
+          "#a9871f",
+          "#d4af37",
+          "#e1c360",
+          "#edd789",
+          "#f8ebb3"
+        ]
+      },
+      "neutral-bg": {
+        "role": "neutral",
+        "displayName": "OLED Void Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#0a0a0c",
+          "#121216",
+          "#1a1a20",
+          "#24242c",
+          "#30303a",
+          "#424245",
+          "#86868b"
+        ]
+      },
+      "neutral-card": {
+        "role": "neutral",
+        "displayName": "Frosted Obsidian Glass",
+        "canonical": "rgba(18, 18, 22, 0.75)",
+        "tonalRamp": [
+          "#08080a",
+          "#121216",
+          "#1b1b22",
+          "#262630",
+          "#343440",
+          "#454554",
+          "#58586a",
+          "#6e6e82"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Hero",
+        "purpose": "Full-bleed hero titles and high-impact automotive statements."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Vehicle model names and primary feature section titles."
+      },
+      "title": {
+        "displayName": "Card Title",
+        "purpose": "Component headings, cockpit features, and modal subtitles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptive narrative and vehicle specifications."
+      },
+      "label": {
+        "displayName": "Metric Label",
+        "purpose": "Uppercase tracking badges, category tags, and spec units."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-ambient",
+        "value": "0 10px 30px rgba(0, 0, 0, 0.5)",
+        "purpose": "Ambient floating lift for glass spec strips and cards."
+      },
+      {
+        "name": "white-hover-glow",
+        "value": "0 0 25px rgba(255, 255, 255, 0.25)",
+        "purpose": "Luminous hover state on primary white pill buttons."
+      },
+      {
+        "name": "gold-vip-glow",
+        "value": "0 15px 35px rgba(212, 175, 55, 0.25)",
+        "purpose": "Atmospheric gold aura on VIP reservation and floating actions."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-apple",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Apple spring mechanical curve for interactive transforms and scaling."
+      },
+      {
+        "name": "transition-standard",
+        "value": "all 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Standard interactive element transition duration."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "1024px"
+      },
+      {
+        "name": "desktop",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Pill",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast Apple-style white pill button for primary calls to action.",
+      "html": "<button class=\"ds-btn-primary\">Explorer la Galerie</button>",
+      "css": ".ds-btn-primary { background: #f5f5f7; color: #000000; font-family: 'Inter', -apple-system, sans-serif; font-size: 0.85rem; font-weight: 600; padding: 10px 26px; border-radius: 980px; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; letter-spacing: -0.2px; transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #ffffff; transform: scale(1.03); box-shadow: 0 0 25px rgba(255, 255, 255, 0.25); }"
+    },
+    {
+      "name": "VIP Instant Booking Pill",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Imperial Gold action pill for WhatsApp concierge and booking triggers.",
+      "html": "<button class=\"ds-btn-accent\">Confirmer la Réservation ↗</button>",
+      "css": ".ds-btn-accent { background: #d4af37; color: #000000; font-family: 'Inter', -apple-system, sans-serif; font-size: 0.88rem; font-weight: 700; padding: 12px 24px; border-radius: 980px; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; letter-spacing: -0.2px; transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-accent:hover { transform: scale(1.03); box-shadow: 0 15px 35px rgba(212, 175, 55, 0.3); }"
+    },
+    {
+      "name": "Floating Glass Spec Strip",
+      "kind": "custom",
+      "refersTo": "card-glass",
+      "description": "Floating frosted capsule displaying vehicle key metrics.",
+      "html": "<div class=\"ds-specs-strip\"><div class=\"ds-spec-item\"><span class=\"ds-num\">585 ch</span><span class=\"ds-label\">V8 Biturbo</span></div><div class=\"ds-specs-div\"></div><div class=\"ds-spec-item\"><span class=\"ds-num\">4.5s</span><span class=\"ds-label\">0-100 km/h</span></div></div>",
+      "css": ".ds-specs-strip { display: inline-flex; align-items: center; gap: 2rem; background: rgba(18, 18, 22, 0.75); border: 1px solid rgba(255, 255, 255, 0.12); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); padding: 0.55rem 2rem; border-radius: 980px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); font-family: 'Inter', -apple-system, sans-serif; } .ds-spec-item { display: flex; flex-direction: column; align-items: center; text-align: center; } .ds-num { font-size: 1.05rem; font-weight: 700; color: #f5f5f7; letter-spacing: -0.5px; } .ds-label { font-size: 0.62rem; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #86868b; } .ds-specs-div { width: 1px; height: 18px; background: rgba(255, 255, 255, 0.12); }"
+    },
+    {
+      "name": "Vault Glass Input",
+      "kind": "input",
+      "refersTo": "input-vault",
+      "description": "Dark translucent recessed input field for the booking vault.",
+      "html": "<input type=\"text\" class=\"ds-input-vault\" placeholder=\"Ex: 3 jours\" value=\"3\" />",
+      "css": ".ds-input-vault { width: 100%; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 0.75rem 1rem; color: #f5f5f7; font-family: 'Inter', -apple-system, sans-serif; font-size: 0.95rem; outline: none; transition: border-color 0.2s, background 0.2s; } .ds-input-vault:focus { border-color: #d4af37; background: rgba(255, 255, 255, 0.08); box-shadow: 0 0 15px rgba(212, 175, 55, 0.15); }"
+    },
+    {
+      "name": "Dynamic Chapter Badge",
+      "kind": "chip",
+      "refersTo": "button-ghost",
+      "description": "Pill badge displaying active track chapters and vehicle editions.",
+      "html": "<span class=\"ds-chapter-badge\">01. ÉVEIL DU MONSTRE</span>",
+      "css": ".ds-chapter-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); padding: 0.3rem 0.85rem; border-radius: 980px; font-family: 'Inter', -apple-system, sans-serif; font-size: 0.7rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #d4af37; backdrop-filter: blur(10px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Obsidian Vault",
+    "overview": "The SAKOU PRESTIGE visual system embodies architectural luxury, drawing direct inspiration from Apple product keynotes and bespoke automotive ateliers. Deep, pure OLED blacks (#000000) provide an infinite canvas where high-resolution automotive imagery commands undivided attention. Layered frosted glass elements (rgba(18, 18, 22, 0.75) with 20px blur) hover weightlessly over the background, punctuated by crisp white typography and disciplined, high-value Imperial Gold (#d4af37) accents.\n\nThe interface is deliberate, tactile, and restrained. Rather than competing with the vehicle assets, the design recedes into an atmosphere of exclusive calm, allowing the engineering precision of the cars, leather textures, and sculpted aerodynamic lines to lead the emotional experience.",
+    "keyCharacteristics": [
+      "Deep OLED black void with infinite depth and zero visual noise.",
+      "Frosted obsidian glass surfaces (backdrop-filter: saturate(180%) blur(20px)).",
+      "Strict, high-contrast white & gold hierarchy with Apple-inspired pill geometry (border-radius: 980px).",
+      "Fluid cubic-bezier motion (cubic-bezier(0.16, 1, 0.3, 1)) emulating precision mechanical hardware.",
+      "Native trilingual typographic harmony across Latin (Inter) and Arabic (Cairo) scripts."
+    ],
+    "rules": [
+      {
+        "name": "The Rarity of Gold Rule",
+        "body": "Imperial Gold (#d4af37) is reserved exclusively for high-tier signals, price numbers, eyebrow tags, and final checkout triggers. It never covers more than 5% of any viewport.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pure Black Ground Rule",
+        "body": "Background surfaces never use generic muddy grays; every container derives from #000000 or frosted glass overlaid directly on #000000.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tight Tracking Rule",
+        "body": "All Latin display typography above 24px must use negative letter-spacing (-0.5px to -2px) for Apple-style optical density; Arabic typography (Cairo) maintains 0px letter-spacing for organic cursive flow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Refraction Over Shadow Rule",
+        "body": "Depth is created first by 20px frosted backdrop blur (backdrop-filter: blur(20px) saturate(180%)) and 1px luminous edge borders (rgba(255, 255, 255, 0.12)). Shadows remain soft, diffuse, and atmospheric.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do maintain a strict OLED black base (#000000) for all stage canvases and hero tracks.",
+      "Do use border-radius: 980px on all primary buttons, badges, and floating spec strips.",
+      "Do apply backdrop-filter: saturate(180%) blur(20px) to all floating glass cards and navigation elements.",
+      "Do use the Apple spring easing cubic-bezier(0.16, 1, 0.3, 1) on all transitions and hover states.",
+      "Do preserve full bidirectional alignment (LTR for French/English, RTL for Arabic with Cairo)."
+    ],
+    "donts": [
+      "Don't use generic saturated colors (reds, blues, greens) for interface chrome; color belongs exclusively in vehicle photography and Imperial Gold accents.",
+      "Don't use opaque flat gray cards without backdrop blur or hairline borders.",
+      "Don't use sharp rectangular buttons without border radius for primary actions.",
+      "Don't exceed 5% total viewport coverage with Imperial Gold."
+    ]
+  }
+}
